@@ -1,0 +1,24 @@
+<extentreports>
+    <configuration>
+        <!-- Report Theme: DARK or STANDARD -->
+        <theme>DARK</theme>
+
+        <!-- Report Title -->
+        <documentTitle>Manish Automation Test Report</documentTitle>
+
+        <!-- Report Name -->
+        <reportName>Manish Extent Test Report</reportName>
+
+        <!-- Add Timestamp to Report -->
+        <timeStampFormat>yyyy-MM-dd HH:mm:ss</timeStampFormat>
+
+        <!-- Encoding -->
+        <encoding>UTF-8</encoding>
+
+        <!-- Show Categories in the Report -->
+        <enableCategoryView>true</enableCategoryView>
+
+        <!-- Show Tests with No Assignments -->
+        <protocol>https</protocol>
+    </configuration>
+</extentreports>
